@@ -240,7 +240,7 @@ http://tv.ttk.mx:9072
 #EXTINF:-1 tvg-name="2x2" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/2x2.png" group-title="Комедии",2x2
 http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 tvg-name="Пятница" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Friday.png" group-title="Комедии",Пятница
-https://edge06d.mediavitrina.ru/hls-livef8/friday/index.m3u8?token=v2.UW-u0kQGEMO30PmhHLwSqeB-BJFXcrI9QgTw_TgXhNA.SHVohbWyTlBYCoOpQkSYMeSsi9gW5ZEE2opc5geGK4Y.1796557104.09013a19dc5c7c9363f33f227291f996
+http://31.148.5.241/kanal_16/index.m3u8
 #EXTINF:-1 tvg-name="Пятница 720x576" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Friday.png" group-title="Комедии",Пятница 720x576
 http://91.205.196.7:8000/play/a01a
 #EXTINF:-1 tvg-name="СТС" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/STS.png" group-title="Комедии",СТС
@@ -380,7 +380,7 @@ https://online.radioroks.ua/RadioROKS_HD
 #EXTINF:-1 tvg-id="RELAX.cz" tvg-name="RELAX" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/relax.png" group-title="Музыка",RELAX
 https://dash2.antik.sk/live/test_relax/playlist.m3u8
 #EXTINF:-1 tvg-name="Relaxon" tvg-logo="https://raw.githubusercontent.com/MarhyCZ/picons/master/640/relax.png" group-title="Музыка",Relaxon
-http://176.122.99.7:7000/ch317/video.m3u8
+https://iptv.prosto.tv/ch317/video.m3u8
 #EXTINF:-1 tvg-name="Комната релакс" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00492.jpg" group-title="Музыка",Комната релакс
 https://iptv.prosto.tv/ch328/video.m3u8
 #EXTINF:-1 tvg-name="Музыка 1 International" tvg-logo="https://img.catcast.tv/uploads/25062020/logos/37745-5ef3d10ff0621.png" group-title="Музыка",Музыка 1 International
