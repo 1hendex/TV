@@ -46,7 +46,7 @@ https://kino-1.catcast.tv/content/38617/index.m3u8?token=0ee1b810cb70fabf816a92c
 #EXTINF:-1 tvg-id="kinopokaz" tvg-name="Кинопоказ HD" tvg-logo="https://iptvx.one/picons/kinopokaz.png" group-title="Кино+",Кинопоказ HD
 http://tv.ttk.mx:9150
 #EXTINF:-1 tvg-name="Кино ТВ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kino%20TV.png" group-title="Кино+",Кино ТВ
-http://tv.ttk.mx:9113
+http://s2.00x00.es/10179/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Киномикс" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinomiks.png" group-title="Кино+",Киномикс
 http://176.113.48.221:8986/67
 #EXTINF:-1 tvg-name="Киномикс HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinomiks.png" group-title="Кино+",Киномикс HD
@@ -427,80 +427,80 @@ https://iptv.prosto.tv/ch53/video.m3u8
 http://195.189.60.253/zakon_tv_hd/video.m3u8
 #EXTINF:-1 tvg-name="Міледі ТВ" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",Міледі ТВ
 https://iptv.prosto.tv/ch176/video.m3u8
-#EXTINF:-1 tvg-id="amedia_hit_hd" tvg-name="Amedia Hit HD" tvg-logo="https://iptvx.one/picons/amedia-hit.png" group-title="[Не работает]",Amedia Hit HD
-https://fs.uplink.kz/amedia_hit_hd/mono.m3u8?token=onlinetv2
-#EXTINF:-1 tvg-name="Amedia Premium" tvg-logo="https://iptvx.one/picons/amedia-premium.png" group-title="[Не работает]",Amedia Premium
-https://fs.uplink.kz/amedia_premium_hd/mono.m3u8?token=onlinetv2
+#EXTINF:-1 tvg-id="amedia_hit_hd" tvg-name="Amedia Hit HD" tvg-logo="https://iptvx.one/picons/amedia-hit.png" group-title="Кино+",Amedia Hit HD
+http://s2.00x00.es/10178/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Amedia Premium" tvg-logo="https://iptvx.one/picons/amedia-premium.png" group-title="Кино+",Amedia Premium
+http://s2.00x00.es/10162/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="viju+ Serial HD" tvg-logo="https://iptvx.one/picons/vip-serial.png" group-title="[Не работает]",viju+ Serial HD
 http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8
 #EXTINF:-1 tvg-name="viju TV1000 Romantica HD" tvg-logo="https://iptvx.one/picons/viju-tv1000-romantica.png" group-title="[Не работает]",viju TV1000 Romantica HD
 http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
-#EXTINF:-1 tvg-name="Start Air" tvg-logo="https://iptvx.one/picons/start-air.png" group-title="[Не работает]",Start Air
-https://fs.uplink.kz/start_air/mono.m3u8?token=onlinetv2
-#EXTINF:-1 tvg-name="Start World" tvg-logo="https://iptvx.one/picons/start-world.png" group-title="[Не работает]",Start World
-https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv2
+#EXTINF:-1 tvg-name="Start Air" tvg-logo="https://iptvx.one/picons/start-air.png" group-title="Кино+",Start Air
+http://s2.00x00.es/10274/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Start World" tvg-logo="https://iptvx.one/picons/start-world.png" group-title="Кино+",Start World
+http://s2.00x00.es/10275/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="31 Канал (Казахстан)" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",31 Канал (Казахстан)
 https://fs.uplink.kz/31kanal/mono.m3u8?token=onlinetv2
 #EXTINF:-1 tvg-name="312Кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",312Кино
 http://176.126.166.43:1935/live/312kino/playlist.m3u8
 #EXTINF:-1 tvg-name="В мире животных" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",В мире животных
 https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="ДОЖДЬ" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-26/a9/16/a91698e6d45b7f4fbc834685d8d663d2.jpg" group-title="[Не работает]",ДОЖДЬ
+#EXTINF:-1 tvg-name="ДОЖДЬ" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-26/a9/16/a91698e6d45b7f4fbc834685d8d663d2.jpg" group-title="Кино",ДОЖДЬ
 https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
-#EXTINF:-1 tvg-name="Наш Кинопоказ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Наш Кинопоказ
-http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
+#EXTINF:-1 tvg-name="Наш Кинопоказ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино+",Наш Кинопоказ
+http://s2.00x00.es/10199/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Приключения HD" tvg-logo="https://1rus.ru/content/y1/o4/OKSM8mP4jI02kaCiMTgQ_720x406.webp" group-title="[Не работает]",Приключения HD
 https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Телеканал Андийцы" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="[Не работает]",Телеканал Андийцы
+#EXTINF:-1 tvg-name="Телеканал Андийцы" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Кино",Телеканал Андийцы
 https://v2.catcast.tv/content/34114/index.m3u8
-#EXTINF:-1 tvg-name="Мелодія FM - Romantic HD" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",Мелодія FM - Romantic HD
+#EXTINF:-1 tvg-name="Мелодія FM - Romantic HD" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Музыка",Мелодія FM - Romantic HD
 https://online.melodiafm.ua/MelodiaFM_Romantic_HD
-#EXTINF:-1 tvg-name="Тіса iptv*org*ua" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",Тіса iptv*org*ua
+#EXTINF:-1 tvg-name="Тіса iptv*org*ua" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Музыка",Тіса iptv*org*ua
 http://radio.nrcu.gov.ua:8000/tysafm-mp3
 #EXTINF:-1 tvg-name="Channel 11 (Израиль)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" group-title="[Не работает]",Channel 11 (Израиль)
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Телеканал Репортер Одеса" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",Телеканал Репортер Одеса
 http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8
-#EXTINF:-1 tvg-name="CINEMAN" tvg-logo="https://iptvx.one/picons/cineman.png" group-title="[Не работает]",CINEMAN
-http://stream.mcquack.net/122/index.m3u8
+#EXTINF:-1 tvg-name="CINEMAN" tvg-logo="https://iptvx.one/picons/cineman.png" group-title="Кино",CINEMAN
+http://s2.00x00.es/20972/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="CineMan Thriller" tvg-logo="https://iptvx.one/picons/cineman-thriller.png" group-title="[Не работает]",CineMan Thriller
 http://stream.mcquack.net/352/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="Cineman Катастрофы" tvg-logo="https://iptvx.one/picons/cineman-katastrofy.png" group-title="[Не работает]",Cineman Катастрофы
-http://stream.mcquack.net/471/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="Cineman Катастрофы" tvg-logo="https://iptvx.one/picons/cineman-katastrofy.png" group-title="Кино",Cineman Катастрофы
+https://live.uspeh.my/8957/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="FRESH CINEMA" tvg-logo="https://iptvx.one/picons/fresh-cinema.png" group-title="[Не работает]",FRESH CINEMA
 http://stream.mcquack.net/423/index.m3u8
-#EXTINF:-1 tvg-name="KinoKazka" tvg-logo="https://iptvx.one/picons/kinokazka.png" group-title="[Не работает]",KinoKazka
-http://stream.mcquack.net/167/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="KinoKazka" tvg-logo="https://iptvx.one/picons/kinokazka.png" group-title="Кино",KinoKazka
+http://s2.00x00.es/10674/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="KinoLiving HD" tvg-logo="https://iptvx.one/picons/kinoliving.png" group-title="[Не работает]",KinoLiving HD
 http://stream.mcquack.net/445/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="Kinowood HD" tvg-logo="https://iptvx.one/picons/kinowood.png" group-title="[Не работает]",Kinowood HD
-http://stream.mcquack.net/446/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="КИНОСАТ" tvg-logo="https://iptvx.one/picons/kinosat.png" group-title="[Не работает]",КИНОСАТ
-http://stream.mcquack.net/421/index.m3u8
+#EXTINF:-1 tvg-name="Kinowood HD" tvg-logo="https://iptvx.one/picons/kinowood.png" group-title="Кино",Kinowood HD
+http://s2.00x00.es/10225/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="КИНОСАТ" tvg-logo="https://iptvx.one/picons/kinosat.png" group-title="Кино+",КИНОСАТ
+http://s2.00x00.es/10200/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Душевное" tvg-logo="https://iptvx.one/picons/dushevnoe.png" group-title="[Не работает]",Душевное
 http://stream.mcquack.net/213/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="shokiruyushchee-hd" tvg-name="Шокирующее HD" tvg-logo="https://iptvx.one/picons/shokiruyushchee-hd.png" group-title="[Не работает]",Шокирующее HD
-http://stream.mcquack.net/75/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="shokiruyushchee-hd" tvg-name="Шокирующее HD" tvg-logo="https://iptvx.one/picons/shokiruyushchee-hd.png" group-title="Кино+",Шокирующее HD
+http://s2.00x00.es/10194/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Блокбастер HD" tvg-logo="https://iptvx.one/picons/blokbaster.png" group-title="[Не работает]",Блокбастер HD
 http://stream.mcquack.net/364/index.m3u8
-#EXTINF:-1 tvg-id="ostrosyuzhetnoe_hd" tvg-name="Остросюжетное HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Ostrosyuzhetnoe.png" group-title="[Не работает]",Остросюжетное HD
-http://stream.mcquack.net/214/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="ostrosyuzhetnoe_hd" tvg-name="Остросюжетное HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Ostrosyuzhetnoe.png" group-title="Кино+",Остросюжетное HD
+http://s2.00x00.es/10125/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Fresh Romantic HD" tvg-logo="https://iptvx.one/picons/fresh-romantic.png" group-title="[Не работает]",Fresh Romantic HD
 http://stream.mcquack.net/433/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Kinosweet HD" tvg-logo="https://iptvx.one/picons/kinosweet.png" group-title="[Не работает]",Kinosweet HD
 http://stream.mcquack.net/447/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="Сiмейнi Мелодрами+" tvg-logo="https://iptvx.one/picons/cineman-melodrama.png" group-title="[Не работает]",Сiмейнi Мелодрами+
-http://stream.mcquack.net/137/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="Хит HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Hit.png" group-title="[Не работает]",Хит HD
-http://stream.mcquack.net/363/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="Сiмейнi Мелодрами+" tvg-logo="https://iptvx.one/picons/cineman-melodrama.png" group-title="Кино",Сiмейнi Мелодрами+
+http://s2.00x00.es/10664/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Хит HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Hit.png" group-title="Кино+",Хит HD
+http://s2.00x00.es/10198/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Investigation Discovery" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Discovery.png" group-title="[Не работает]",Investigation Discovery
 http://stream.mcquack.net/205/index.m3u8
 #EXTINF:-1 tvg-name="Kentron (Армения)" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Kentron (Армения)
 http://stream.mcquack.net/39/index.m3u8
 #EXTINF:-1 tvg-name="Maincast Кiберспорт" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" group-title="[Не работает]",Maincast Кiберспорт
 http://stream.mcquack.net/490/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="канал" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",канал
-http://stream.mcquack.net/157/index.m3u8
+#EXTINF:-1 tvg-name="канал" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",канал
+http://s2.00x00.es/10609/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Моя стихия" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Моя стихия
 http://stream.mcquack.net/141/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Премиальное" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Премиальное
@@ -509,15 +509,15 @@ http://stream.mcquack.net/421/index.m3u8
 http://stream.mcquack.net/421/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Соль" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Соль
 http://stream.mcquack.net/398/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="ТБ HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Futbol%201.png" group-title="[Не работает]",ТБ HD
-http://stream.mcquack.net/156/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="2+2" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",2+2
-http://stream.mcquack.net/173/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="ТБ HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Futbol%201.png" group-title="Украина",ТБ HD
+http://s2.00x00.es/10612/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="2+2" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",2+2
+http://s2.00x00.es/10616/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Машина часу" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",Машина часу
 http://stream.mcquack.net/140/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="МТМ Запоріжжя" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",МТМ Запоріжжя
-https://stream.ztv.zp.ua/hls/live.m3u8
+#EXTINF:-1 tvg-name="МТМ Запоріжжя" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",МТМ Запоріжжя
+http://s2.00x00.es/10646/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="ОЦЕ" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",ОЦЕ
 http://stream.mcquack.net/329/index.m3u8
-#EXTINF:-1 tvg-name="Перший Автомобільний" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",Перший Автомобільний
-http://stream.mcquack.net/404/index.m3u8
+#EXTINF:-1 tvg-name="Перший Автомобільний" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",Перший Автомобільний
+http://s2.00x00.es/10630/index.m3u8?token=0C0BB8C458E3
