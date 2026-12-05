@@ -1,0 +1,57 @@
+name: Auto-update IPTV clean.m3u
+
+on:
+  schedule:
+    - cron: "0 4 */2 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-playlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout IPTV branch
+        uses: actions/checkout@v4
+        with:
+          ref: IPTV
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Run self-test
+        run: python check_streams.py --self-test
+
+      - name: Check and refresh clean.m3u
+        run: |
+          python check_streams.py \
+            --clean clean.m3u \
+            --refresh-sources \
+            --scope broken,kinoplus \
+            --duration 35 \
+            --probe-workers 12 \
+            --play-workers 10 \
+            --per-host-concurrency 2 \
+            --per-host-delay 1.0 \
+            --apply
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet clean.m3u; then
+            echo "No changes to clean.m3u"
+            exit 0
+          fi
+          git add clean.m3u
+          git commit -m "Auto-update clean.m3u [skip ci]"
+          git push origin IPTV
