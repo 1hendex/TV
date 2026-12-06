@@ -6,7 +6,7 @@ http://tv.ttk.mx:9156
 #EXTINF:-1 tvg-name="STAR CINEMA HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Star%20Cinema.png" group-title="Кино+",STAR CINEMA HD
 http://146.59.93.251:80/10190/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="TV 1000" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/TV1000.png" group-title="Кино+",TV 1000
-http://54.37.138.30:80/10102/index.m3u8?token=0C0BB8C458E3
+https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
 #EXTINF:-1 tvg-name="TV 1000" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/TV1000.png" group-title="Кино+",TV 1000 (Резерв)
 http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 tvg-name="TV 1000 Action" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/TV1000%20Action.png" group-title="Кино+",TV 1000 Action
@@ -22,7 +22,7 @@ http://54.37.138.30:80/10116/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="viju+ Megahit HD" tvg-logo="https://iptvx.one/picons/vip-megahit.png" group-title="Кино+",viju+ Megahit HD
 http://54.37.138.30:80/10117/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="viju+ Comedy HD" tvg-logo="https://iptvx.one/picons/vip-comedy.png" group-title="Кино+",viju+ Comedy HD
-http://54.37.138.30:80/10119/index.m3u8?token=0C0BB8C458E3
+http://54.37.138.30:80/10120/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="viju Explore" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Viasat%20Explore.png" group-title="Кино+",viju Explore
 http://tv.ttk.mx:9184
 #EXTINF:-1 tvg-name="viju History" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Viasat%20History.png" group-title="Кино+",viju History
@@ -74,7 +74,7 @@ http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-id="kinokomedia" tvg-name="Кинокомедия" tvg-logo="https://iptvx.one/picons/kinokomedia.png" group-title="Кино+",Кинокомедия
 http://54.37.138.30:80/10134/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-id="kinokomedia" tvg-name="Кинокомедия (Резерв)" tvg-logo="https://iptvx.one/picons/kinokomedia.png" group-title="Кино+",Кинокомедия (Резерв)
-http://54.37.138.30:80/10134/index.m3u8?token=0C0BB8C458E3
+http://185.46.16.239:8000/Fox_HD
 #EXTINF:-1 tvg-id="566" tvg-name="КИНОПРЕМЬЕРА HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinopremiera.png" group-title="Кино+",КИНОПРЕМЬЕРА HD
 http://85.234.100.185:80/10167/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="КИНОПРЕМЬЕРА HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinopremiera.png" group-title="Кино+",КИНОПРЕМЬЕРА HD (Резерв 2)
@@ -495,7 +495,7 @@ https://online.melodiafm.ua/MelodiaFM_Romantic_HD
 http://radio.nrcu.gov.ua:8000/tysafm-mp3
 #EXTINF:-1 tvg-name="Channel 11 (Израиль)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" group-title="[Не работает]",Channel 11 (Израиль)
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="Телеканал Репортер Одеса" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",Телеканал Репортер Одеса
+#EXTINF:-1 tvg-name="Телеканал Репортер Одеса" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",Телеканал Репортер Одеса
 http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8
 #EXTINF:-1 tvg-name="CINEMAN" tvg-logo="https://iptvx.one/picons/cineman.png" group-title="Кино",CINEMAN
 http://57.128.183.163:80/20972/index.m3u8?token=0C0BB8C458E3
