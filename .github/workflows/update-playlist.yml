@@ -36,7 +36,7 @@ jobs:
           python check_streams.py \
             --clean clean.m3u \
             --refresh-sources \
-            --scope broken,kinoplus \
+            --scope broken \
             --duration 35 \
             --probe-workers 12 \
             --play-workers 10 \
