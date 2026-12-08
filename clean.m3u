@@ -4,25 +4,21 @@ http://tv.ttk.mx:9155
 #EXTINF:-1 tvg-name="Amedia 2" tvg-logo="https://i.imgur.com/2pAHdAi.png" group-title="Кино+",Amedia 2
 http://tv.ttk.mx:9156
 #EXTINF:-1 tvg-name="STAR CINEMA HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Star%20Cinema.png" group-title="Кино+",STAR CINEMA HD
-http://146.59.93.251:80/10190/index.m3u8?token=0C0BB8C458E3
+https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
 #EXTINF:-1 tvg-name="TV 1000" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/TV1000.png" group-title="Кино+",TV 1000
-http://54.37.138.30:80/10102/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="TV 1000" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/TV1000.png" group-title="Кино+",TV 1000 (Резерв)
-http://213.91.179.28:8000/play/a0bx
+http://tv.ttk.mx:9181
 #EXTINF:-1 tvg-name="TV 1000 Action" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/TV1000%20Action.png" group-title="Кино+",TV 1000 Action
-http://54.37.138.30:80/10104/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="TV 1000 Action" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/TV1000%20Action.png" group-title="Кино+",TV 1000 Action (Резерв)
 http://tv.ttk.mx:9182
 #EXTINF:-1 tvg-name="TV 1000 Русское Кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/TV1000%20Russkoe%20Kino.png" group-title="Кино+",TV 1000 Русское Кино
-http://54.37.138.30:80/10106/index.m3u8?token=0C0BB8C458E3
+http://tv.ttk.mx:9183
 #EXTINF:-1 tvg-name="TV 1000 Русское Кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/TV1000%20Russkoe%20Kino.png" group-title="Кино+",TV 1000 Русское Кино (Резерв)
 http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8
 #EXTINF:-1 tvg-name="viju+ Premiere HD" tvg-logo="https://iptvx.one/picons/vip-premiere.png" group-title="Кино+",viju+ Premiere HD
-http://54.37.138.30:80/10115/index.m3u8?token=0C0BB8C458E3
+http://185.46.16.239:8000/VIP_Premiere
 #EXTINF:-1 tvg-name="viju+ Megahit HD" tvg-logo="https://iptvx.one/picons/vip-megahit.png" group-title="Кино+",viju+ Megahit HD
-http://54.37.138.30:80/10117/index.m3u8?token=0C0BB8C458E3
+http://185.46.16.239:8000/VIP_Megahit
 #EXTINF:-1 tvg-name="viju+ Comedy HD" tvg-logo="https://iptvx.one/picons/vip-comedy.png" group-title="Кино+",viju+ Comedy HD
-http://54.37.138.30:80/10119/index.m3u8?token=0C0BB8C458E3
+http://185.46.16.239:8000/VIP_Comedy
 #EXTINF:-1 tvg-name="viju Explore" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Viasat%20Explore.png" group-title="Кино+",viju Explore
 http://tv.ttk.mx:9184
 #EXTINF:-1 tvg-name="viju History" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Viasat%20History.png" group-title="Кино+",viju History
@@ -32,25 +28,23 @@ http://tv.ttk.mx:9186
 #EXTINF:-1 tvg-name="viju+ Sport" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Viasat%20Sport.png" group-title="Кино+",viju+ Sport
 http://tv.ttk.mx:9187
 #EXTINF:-1 tvg-name="Дом Кино Премиум" tvg-logo="https://iptvx.one/picons/dom-kino-premium.png" group-title="Кино+",Дом Кино Премиум
-http://54.37.138.30:80/10126/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Дом Кино Премиум" tvg-logo="https://iptvx.one/picons/dom-kino-premium.png" group-title="Кино+",Дом Кино Премиум (Резерв)
 http://tv.ttk.mx:9084
 #EXTINF:-1 tvg-name="Дом Кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Dom%20Kino.png" group-title="Кино+",Дом Кино
-http://85.234.100.185:80/10168/index.m3u8?token=0C0BB8C458E3
+http://185.121.1.163:8083/DomKino/index.m3u8
 #EXTINF:-1 tvg-name="Дом Кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Dom%20Kino.png" group-title="Кино+",Дом Кино (Резерв)
 http://tv.ttk.mx:9079
 #EXTINF:-1 tvg-name="Домашний" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Domashniy.png" group-title="Кино+",Домашний
 http://tv.ttk.mx:9013
 #EXTINF:-1 tvg-name="Дорама" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Dorama.png" group-title="Кино+",Дорама
-http://135.125.235.54:80/10218/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Дорама" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Dorama.png" group-title="Кино+",Дорама (Резерв)
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv2
+#EXTINF:-1 tvg-name="Дорама" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Dorama.png" group-title="Кино+",Дорама (Резерв)
+http://194.213.121.1:4321/udp/228.0.0.27:1234
 #EXTINF:-1 tvg-name="Дорама HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Dorama.png" group-title="Кино+",Дорама HD
-http://135.125.235.54:80/10219/index.m3u8?token=0C0BB8C458E3
+http://194.213.121.1:4321/udp/228.0.0.27:1234
 #EXTINF:-1 tvg-name="Золотая коллекция" tvg-logo="https://iptvx.one/picons/mosfilm.png" group-title="Кино+",Золотая коллекция
-http://146.59.93.251:80/10208/index.m3u8?token=0C0BB8C458E3
+http://85.117.61.84/mosfilm/index.m3u8
 #EXTINF:-1 tvg-name="Золотая коллекция" tvg-logo="https://iptvx.one/picons/mosfilm.png" group-title="Кино+",Золотая коллекция (Резерв)
-http://185.121.1.163:8083/Mosfilm/index.m3u8
+http://tv.ttk.mx:9169
 #EXTINF:-1 tvg-id="405" tvg-name="Звезда" tvg-logo="http://epg.it999.ru/img/405.png" group-title="Кино+",Звезда
 http://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="4661" tvg-name="Звезда Плюс" tvg-logo="http://epg.it999.ru/img/4661.png" group-title="Кино+",Звезда Плюс
@@ -58,61 +52,47 @@ http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:-1 tvg-name="Кино 1 International" tvg-logo="https://iptvx.one/picons/kino-1.png" group-title="Кино+",Кино 1 International
 https://kino-1.catcast.tv/content/38617/index.m3u8?token=0ee1b810cb70fabf816a92c7fbac144a
 #EXTINF:-1 tvg-id="kinopokaz" tvg-name="Кинопоказ HD" tvg-logo="https://iptvx.one/picons/kinopokaz.png" group-title="Кино+",Кинопоказ HD
-http://54.37.138.30:80/10110/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-id="kinopokaz" tvg-name="Кинопоказ HD" tvg-logo="https://iptvx.one/picons/kinopokaz.png" group-title="Кино+",Кинопоказ HD (Резерв)
 http://tv.ttk.mx:9150
 #EXTINF:-1 tvg-name="Кино ТВ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kino%20TV.png" group-title="Кино+",Кино ТВ
-http://146.59.93.251:80/10179/index.m3u8?token=0C0BB8C458E3
+http://185.46.16.239:8000/Kino_TV
 #EXTINF:-1 tvg-name="Кино ТВ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kino%20TV.png" group-title="Кино+",Кино ТВ (Резерв)
 http://tv.ttk.mx:9113
 #EXTINF:-1 tvg-name="Киномикс" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinomiks.png" group-title="Кино+",Киномикс
-http://147.45.50.26:80/10136/index.m3u8?token=0C0BB8C458E3
+http://185.121.1.163:8083/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-name="Киномикс HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinomiks.png" group-title="Кино+",Киномикс HD
-http://147.45.50.26:80/10137/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киномикс HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinomiks.png" group-title="Кино+",Киномикс HD (Резерв)
-http://93.170.254.17/Kinomiks/index.m3u8
+http://176.113.48.221:8986/67
 #EXTINF:-1 tvg-id="kinokomedia" tvg-name="Кинокомедия" tvg-logo="https://iptvx.one/picons/kinokomedia.png" group-title="Кино+",Кинокомедия
-http://54.37.138.30:80/10134/index.m3u8?token=0C0BB8C458E3
+http://176.113.48.221:8986/113
 #EXTINF:-1 tvg-id="kinokomedia" tvg-name="Кинокомедия (Резерв)" tvg-logo="https://iptvx.one/picons/kinokomedia.png" group-title="Кино+",Кинокомедия (Резерв)
-http://54.37.138.30:80/10134/index.m3u8?token=0C0BB8C458E3
+http://185.46.16.239:8000/Fox_HD
 #EXTINF:-1 tvg-id="566" tvg-name="КИНОПРЕМЬЕРА HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinopremiera.png" group-title="Кино+",КИНОПРЕМЬЕРА HD
-http://85.234.100.185:80/10167/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="КИНОПРЕМЬЕРА HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinopremiera.png" group-title="Кино+",КИНОПРЕМЬЕРА HD (Резерв 2)
 http://tv.ttk.mx:9162
 #EXTINF:-1 tvg-name="Киносвидание" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinosvidanie.png" group-title="Кино+",Киносвидание
-http://147.45.50.26:80/10138/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносвидание" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinosvidanie.png" group-title="Кино+",Киносвидание (Резерв)
 http://tv.ttk.mx:9164
 #EXTINF:-1 tvg-name="Киносемья HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinosemja.png" group-title="Кино+",Киносемья HD
-http://147.45.50.26:80/10140/index.m3u8?token=0C0BB8C458E3
+http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 tvg-name="Киносемья (Резерв)" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinosemja.png" group-title="Кино+",Киносемья (Резерв)
 http://tv.ttk.mx:9161
 #EXTINF:-1 tvg-name="Киносерия" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinoserija.png" group-title="Кино+",Киносерия
-http://147.45.50.26:80/10142/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киносерия" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinoserija.png" group-title="Кино+",Киносерия (Резерв)
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv2
 #EXTINF:-1 tvg-name="Киноужас" tvg-logo="https://iptvx.one/picons/kinouzhas.png" group-title="Кино+",Киноужас
-http://146.59.93.251:80/10186/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Киноужас" tvg-logo="https://iptvx.one/picons/kinouzhas.png" group-title="Кино+",Киноужас (Резерв)
 http://tv.ttk.mx:9193
 #EXTINF:-1 tvg-name="Кинохит" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinohit.png" group-title="Кино+",Кинохит
-http://147.45.50.26:80/10144/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Кинохит" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinohit.png" group-title="Кино+",Кинохит (Резерв)
 http://tv.ttk.mx:9163
 #EXTINF:-1 tvg-name="МУЖСКОЕ КИНО HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Muzhskoe%20Kino.png" group-title="Кино+",МУЖСКОЕ КИНО HD
-http://146.59.93.251:80/10181/index.m3u8?token=0C0BB8C458E3
+http://176.113.48.221:8986/136
 #EXTINF:-1 tvg-name="МУЖСКОЕ КИНО HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Muzhskoe%20Kino.png" group-title="Кино+",МУЖСКОЕ КИНО HD (Резерв)
 http://tv.ttk.mx:9165
 #EXTINF:-1 tvg-name="Наше Новое кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Nashe%20Novoe%20Kino.png" group-title="Кино+",Наше Новое кино
-http://85.234.100.185:80/10169/index.m3u8?token=0C0BB8C458E3
+http://185.46.16.239:8000/Nickelodeon
 #EXTINF:-1 tvg-name="Наше Новое кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Nashe%20Novoe%20Kino.png" group-title="Кино+",Наше Новое кино (Резерв)
 http://91.205.196.7:8000/play/a03k
 #EXTINF:-1 tvg-name="Победа" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Pobeda.png" group-title="Кино+",Победа
-http://85.234.100.185:80/10176/index.m3u8?token=0C0BB8C458E3
+http://tv.ttk.mx:9149
 #EXTINF:-1 tvg-name="Родное Кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Rodnoe%20Kino.png" group-title="Кино+",Родное Кино
-http://85.234.100.185:80/10170/index.m3u8?token=0C0BB8C458E3
+http://176.113.48.221:8986/33
 #EXTINF:-1 tvg-name="Русский Роман" tvg-logo="https://iptvx.one/picons/russkiy-roman.png" group-title="Кино+",Русский Роман
-http://147.45.50.26:80/10158/index.m3u8?token=0C0BB8C458E3
+http://185.46.16.239:8000/Russkiy_roman
 #EXTINF:-1 tvg-name="Русский Роман (Резерв)" tvg-logo="https://iptvx.one/picons/russkiy-roman.png" group-title="Кино+",Русский Роман (Резерв)
 http://vod.tuva.ru/rusroman/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Т24" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Techno%2024.png" group-title="Кино+",Т24
@@ -120,15 +100,11 @@ http://tv.ttk.mx:9056
 #EXTINF:-1 tvg-id="ntv" tvg-name="НТВ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/NTV.png" group-title="Кино+",НТВ
 http://tv.ttk.mx:9127
 #EXTINF:-1 tvg-name="НТВ Сериал" tvg-logo="https://iptvx.one/picons/ntv-serial.png" group-title="Кино+",НТВ Сериал
-http://147.45.50.26:80/10154/index.m3u8?token=0C0BB8C458E3
+http://91.205.196.7:8000/play/a02g
 #EXTINF:-1 tvg-name="НТВ Хит" tvg-logo="https://iptvx.one/picons/ntv-hit.png" group-title="Кино+",НТВ Хит
-http://147.45.50.26:80/10155/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="НТВ Хит" tvg-logo="https://iptvx.one/picons/ntv-hit.png" group-title="Кино+",НТВ Хит (Резерв)
 http://178.134.1.158:8081/ntvhit/index.m3u8
 #EXTINF:-1 tvg-name="Animal Planet HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Animal%20Planet.png" group-title="Кино",Animal Planet HD
-http://s7.merlive.am/animalplanet/index.m3u8
-#EXTINF:-1 tvg-name="Che TV" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Che.png" group-title="Кино",Che TV
-http://s7.merlive.am/Che/index.m3u8
+http://91.205.196.7:8000/play/a029
 #EXTINF:-1 tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml" tvg-name="FILM TV Кінозал" tvg-logo="http://filmtvgroup.site/uploads/channel/K1.png" group-title="Кино",FILM TV Кінозал
 https://ottiptvfilmtvgroup.zapto.org:8080/FILMTVKinozal/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:-1 tvg-name="NHL (Интересные моменты)" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино",NHL (Интересные моменты)
@@ -192,9 +168,9 @@ http://onair.lviv.fm:8000/lviv.fm
 #EXTINF:-1 tvg-name="Матч TV" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20TV.png" group-title="Кино",Матч TV
 http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 tvg-name="Матч Арена" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Arena.png" group-title="Кино",Матч Арена
-http://31.148.5.241/kanal_3/index.m3u8
+http://185.46.16.239:8000/Match_Arena
 #EXTINF:-1 tvg-name="МАТЧ БОЕЦ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Boets.png" group-title="Кино",МАТЧ БОЕЦ
-http://31.148.5.241/kanal_3/index.m3u8
+http://tv.ttk.mx:9107
 #EXTINF:-1 tvg-name="МАТЧ ПЛАНЕТА" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Planeta.png" group-title="Кино",МАТЧ ПЛАНЕТА
 http://91.205.196.7:8000/play/a02u
 #EXTINF:-1 tvg-name="Матч Премьер" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Premier.png" group-title="Кино",Матч Премьер
@@ -204,13 +180,13 @@ http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-name="Матч ТВ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20TV.png" group-title="Кино",Матч ТВ
 http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 tvg-name="МАТЧ ФУТБОЛ 1 HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Futbol%201.png" group-title="Кино",МАТЧ ФУТБОЛ 1 HD
-http://31.148.5.241/Match_Football_1_HD/index.m3u8
+http://tv.ttk.mx:9114
 #EXTINF:-1 tvg-name="МАТЧ ФУТБОЛ 2 HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Futbol%202.png" group-title="Кино",МАТЧ ФУТБОЛ 2 HD
 http://141.95.55.143/CH3839/index.m3u8
 #EXTINF:-1 tvg-name="Матч Футбол 3 HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Futbol%203.png" group-title="Кино",Матч Футбол 3 HD
 http://176.100.46.245:90/matchfootball3/index.m3u8
 #EXTINF:-1 tvg-name="Матч! Футбол 1" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Futbol%201.png" group-title="Кино",Матч! Футбол 1
-http://31.148.5.241/Match_Football_1_HD/index.m3u8
+http://tv.ttk.mx:9108
 #EXTINF:-1 tvg-name="Матч! Футбол 2" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Futbol%202.png" group-title="Кино",Матч! Футбол 2
 http://141.95.55.143/CH3839/index.m3u8
 #EXTINF:-1 tvg-name="Матч! Футбол 3" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Futbol%203.png" group-title="Кино",Матч! Футбол 3
@@ -225,8 +201,6 @@ https://iptv.prosto.tv/ch331/video.m3u8
 https://iptv.prosto.tv/ch341/video.m3u8
 #EXTINF:-1 tvg-name="Охота и Рыбалка" tvg-logo="https://i.imgur.com/kK3h4aR.png" group-title="Кино",Охота и Рыбалка
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-#EXTINF:-1 tvg-name="Охотник и рыболов HD" tvg-logo="https://i.imgur.com/kK3h4aR.png" group-title="Кино",Охотник и рыболов HD
-http://91.205.196.7:8000/play/a028
 #EXTINF:-1 tvg-name="Парк" tvg-logo="https://pic.rtbcdn.ru/video/2026-03-24/d1/4d/d14d2cf82f1f640f47a69789b2913201.jpg" group-title="Кино",Парк
 https://iptv.prosto.tv/ch350/video.m3u8
 #EXTINF:-1 tvg-name="Пейзаж" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00522.jpg" group-title="Кино",Пейзаж
@@ -247,8 +221,6 @@ https://iptv.prosto.tv/ch344/video.m3u8
 https://iptv.prosto.tv/ch347/video.m3u8
 #EXTINF:-1 tvg-name="Свет вокруг" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00598.jpg" group-title="Кино",Свет вокруг
 https://iptv.prosto.tv/ch351/video.m3u8
-#EXTINF:-1 tvg-name="Сити Эдем - КиноНовелла" tvg-logo="https://i.imgur.com/kK3h4aR.png" group-title="Кино",Сити Эдем - КиноНовелла
-https://cityeden.catcast.tv/content/46209/index.m3u8
 #EXTINF:-1 tvg-name="Солнце" tvg-logo="https://1rus.ru/content/93/ji/w1500_51593566_720x406.webp" group-title="Кино",Солнце
 https://tv.mediacdn.ru/live/solntse/playlist_3000k.m3u8
 #EXTINF:-1 tvg-name="Старт Триумф" tvg-logo="https://iptvx.one/picons/start-triumf.png" group-title="Кино",Старт Триумф
@@ -256,7 +228,7 @@ http://88.218.242.237:8001/Start_Triumf_HD
 #EXTINF:-1 tvg-name="ТV 3" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино",ТV 3
 http://185.46.16.239:8000/TV3
 #EXTINF:-1 tvg-name="ТВ 3" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино",ТВ 3
-http://185.46.16.239:8000/TV3
+http://31.131.141.195:8000/play/a002/index.m3u8
 #EXTINF:-1 tvg-name="ТВ|21" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино",ТВ|21
 http://178.134.1.158:8081/TVXXI/index.m3u8
 #EXTINF:-1 tvg-name="Терраса" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00509.jpg" group-title="Кино",Терраса
@@ -274,17 +246,15 @@ http://tv.ttk.mx:9072
 #EXTINF:-1 tvg-name="2x2" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/2x2.png" group-title="Комедии",2x2
 http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1 tvg-name="Пятница" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Friday.png" group-title="Комедии",Пятница
-http://31.148.5.241/kanal_16/index.m3u8
+http://185.46.16.239:8000/Pyatnitsa
 #EXTINF:-1 tvg-name="Пятница 720x576" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Friday.png" group-title="Комедии",Пятница 720x576
-http://91.205.196.7:8000/play/a01a
+http://vod.tuva.ru/friday/index.m3u8
 #EXTINF:-1 tvg-name="СТС" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/STS.png" group-title="Комедии",СТС
-https://edge06r.mediavitrina.ru/hls-livef6/ctc/index.m3u8?token=v2.gbElW7xjuuUyO22crsXBnguC464TJKtV4FZrhKwIQqU.qqI9oDwT7oj5HB8lYqy9S07twRL599VjJpN717lLGLg.1796557102.019b23b9a547fb36ccc1730f42e921ea
+http://185.46.16.239:8000/STS
 #EXTINF:-1 tvg-name="СТС 720x576" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/STS.png" group-title="Комедии",СТС 720x576
 http://31.131.141.195:8000/play/2030/index.m3u8
 #EXTINF:-1 tvg-name="СТС Love" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/STS%20Love.png" group-title="Комедии",СТС Love
-http://s7.merlive.am/stslove/index.m3u8
-#EXTINF:-1 tvg-name="Че!" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Che.png" group-title="Комедии",Че!
-http://s7.merlive.am/Che/index.m3u8
+http://tv.ttk.mx:9104
 #EXTINF:-1 tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml" tvg-name="Film TV Kids" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Детские",Film TV Kids
 https://ottiptvfilmtvgroup.zapto.org:8080/FilmTVKids/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:-1 tvg-name="pes-i-ko" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Детские",pes-i-ko
@@ -292,7 +262,7 @@ http://88.218.242.237:8001/pes-i-ko
 #EXTINF:-1 tvg-name="Tiji" tvg-logo="https://iptvx.one/picons/tiji.png" group-title="Детские",Tiji
 https://iptv.prosto.tv/ch73/video.m3u8
 #EXTINF:-1 tvg-name="Карусель" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Karusel.png" group-title="Детские",Карусель
-http://85.117.37.43/karusel/index.m3u8
+http://tv.ttk.mx:9007
 #EXTINF:-1 tvg-name="Мультиландия" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Multilandia.png" group-title="Детские",Мультиландия
 http://tv.ttk.mx:9086
 #EXTINF:-1 tvg-name="О!" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Karusel.png" group-title="Детские",О!
@@ -434,15 +404,11 @@ http://portal.ott.pink/C5UK_ArmyTVHD/index.m3u8?token=927E03BF1A83DF5DE6628CAF78
 #EXTINF:-1 tvg-name="Суспільне Перший (T2) (UA)" tvg-logo="http://ottpink.network/picons/suspilne-pershy_165x165.png" group-title="Украина",Суспільне Перший (T2) (UA)
 https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 #EXTINF:-1 tvg-name="Настоящее Страшное ТВ" tvg-logo="https://iptvx.one/picons/nst.png" group-title="Кино",Настоящее Страшное ТВ
-http://85.234.100.185:80/10163/index.m3u8?token=0C0BB8C458E3
+https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="Настоящее Страшное ТВ" tvg-logo="https://iptvx.one/picons/nst.png" group-title="Кино",Настоящее Страшное ТВ (Резерв)
-http://vod.tuva.ru/nst/index.m3u8
+http://178.134.1.158:8081/nst/index.m3u8?token=tva.in.ua
 #EXTINF:-1 tvg-name=".Black" tvg-logo="https://i.imgur.com/Q4A6ci4.png" group-title="Кино+",.Black HD
-http://85.234.100.185:80/10161/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name=".Sci-Fi" tvg-logo="https://i.imgur.com/nSSUHcg.png" group-title="Кино+",.Sci-Fi
-http://147.45.50.26:80/10147/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Discovery Channel HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Discovery.png" group-title="Кино+",Discovery Channel HD
-http://91.205.196.7:8000/play/a023
+http://85.117.61.84/black/index.m3u8
 #EXTINF:-1 tvg-name="Музвар" tvg-logo="https://i.imgur.com/Klu5k9U.png" group-title="Музыка",Музвар
 https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8
 #EXTINF:-1 tvg-name="1+1 Україна" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",1+1 Україна
@@ -453,27 +419,63 @@ https://avers.pp.ua/hls/efir.m3u8
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
 #EXTINF:-1 tvg-name="1+1 Україна (UA)" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",1+1 Україна (UA)
 https://iptv.prosto.tv/ch1/video.m3u8
-#EXTINF:-1 tvg-name="КИНОПРЕМЬЕРА HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinopremiera.png" group-title="Кино+",КИНОПРЕМЬЕРА HD (Резерв)
-http://185.121.1.163:8083/Kinopremyera/index.m3u8
 #EXTINF:-1 tvg-name="Любимое Кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Lubimoe%20Kino.png" group-title="Кино",Любимое Кино
-http://s7.merlive.am/lubimoekino/index.m3u8
+http://176.113.48.221:8986/129
 #EXTINF:-1 tvg-name="Bolt" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино",Bolt HD
 https://iptv.prosto.tv/ch53/video.m3u8
 #EXTINF:-1 tvg-name="Закон" tvg-logo="https://pic.rtbcdn.ru/video/2025-06-12/ea/f8/eaf8e2480b8731cf843ac8d366faa249.jpg" group-title="Кино",Закон
 http://195.189.60.253/zakon_tv_hd/video.m3u8
 #EXTINF:-1 tvg-name="Міледі ТВ" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",Міледі ТВ
 https://iptv.prosto.tv/ch176/video.m3u8
-#EXTINF:-1 tvg-id="amedia_hit_hd" tvg-name="Amedia Hit HD" tvg-logo="https://iptvx.one/picons/amedia-hit.png" group-title="Кино+",Amedia Hit HD
-http://146.59.93.251:80/10178/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Amedia Premium" tvg-logo="https://iptvx.one/picons/amedia-premium.png" group-title="Кино+",Amedia Premium
-http://85.234.100.185:80/10162/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="viju+ Serial HD" tvg-logo="https://iptvx.one/picons/vip-serial.png" group-title="Кино+",viju+ Serial HD
-http://54.37.138.30:80/10121/index.m3u8?token=0C0BB8C458E3
+http://176.113.48.221:8986/68
+#EXTINF:-1 tvg-name="Мелодія FM - Romantic HD" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Музыка",Мелодія FM - Romantic HD
+https://online.melodiafm.ua/MelodiaFM_Romantic_HD
+#EXTINF:-1 tvg-name="Тіса iptv*org*ua" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Музыка",Тіса iptv*org*ua
+http://radio.nrcu.gov.ua:8000/tysafm-mp3
+#EXTINF:-1 tvg-name="Channel 11 (Израиль)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" group-title="Кино",Channel 11 (Израиль)
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="KinoKazka" tvg-logo="https://iptvx.one/picons/kinokazka.png" group-title="Кино",KinoKazka
+http://194.213.121.1:4321/udp/228.0.2.208:1234
+#EXTINF:-1 tvg-name="KinoLiving HD" tvg-logo="https://iptvx.one/picons/kinoliving.png" group-title="Кино",KinoLiving HD
+http://194.213.121.1:4321/udp/228.0.2.206:1234
+#EXTINF:-1 tvg-name="Kinowood HD" tvg-logo="https://iptvx.one/picons/kinowood.png" group-title="Кино",Kinowood HD
+http://194.213.121.1:4321/udp/228.0.1.21:1234
+#EXTINF:-1 tvg-name="Kinosweet HD" tvg-logo="https://iptvx.one/picons/kinosweet.png" group-title="Кино",Kinosweet HD
+http://194.213.121.1:4321/udp/228.0.1.22:1234
+#EXTINF:-1 tvg-name="Новий канал HD" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",Новий канал HD
+http://iptv.prosto.tv:7000/ch6/video.m3u8?telegramm=yossotv
+#EXTINF:-1 tvg-name="2+2" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",2+2
+http://iptv.prosto.tv:7000/ch8/video.m3u8?telegramm=yossotv
+#EXTINF:-1 tvg-name="ОЦЕ" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",ОЦЕ
+http://194.213.121.1:4321/udp/228.0.3.218:1234
+#EXTINF:-1 tvg-name="Перший Автомобільний" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",Перший Автомобільний
+http://194.213.121.1:4321/udp/228.0.0.217:1234
+#EXTINF:-1 tvg-name="Страшное HD" tvg-logo="https://iptvx.one/picons/strashnoe.png" group-title="Кино+",Страшное HD
+http://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1 tvg-name="ДОЖДЬ" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-26/a9/16/a91698e6d45b7f4fbc834685d8d663d2.jpg" group-title="[Не работает]",ДОЖДЬ
+https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Cineman Катастрофы" tvg-logo="https://iptvx.one/picons/cineman-katastrofy.png" group-title="[Не работает]",Cineman Катастрофы
+https://live.uspeh.my/8957/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+#EXTINF:-1 tvg-name="Охотник и рыболов HD" tvg-logo="https://i.imgur.com/kK3h4aR.png" group-title="[Не работает]",Охотник и рыболов HD
+http://91.205.196.7:8000/play/a028
+#EXTINF:-1 tvg-name="Сити Эдем - КиноНовелла" tvg-logo="https://i.imgur.com/kK3h4aR.png" group-title="[Не работает]",Сити Эдем - КиноНовелла
+https://cityeden.catcast.tv/content/46209/index.m3u8
+#EXTINF:-1 tvg-name="Че!" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Che.png" group-title="[Не работает]",Че!
+http://s7.merlive.am/Che/index.m3u8
+#EXTINF:-1 tvg-name=".Sci-Fi" tvg-logo="https://i.imgur.com/nSSUHcg.png" group-title="[Не работает]",.Sci-Fi
+http://147.45.50.26:80/10147/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Discovery Channel HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Discovery.png" group-title="[Не работает]",Discovery Channel HD
+http://91.205.196.7:8000/play/a023
+#EXTINF:-1 tvg-id="amedia_hit_hd" tvg-name="Amedia Hit HD" tvg-logo="https://iptvx.one/picons/amedia-hit.png" group-title="[Не работает]",Amedia Hit HD
+http://146.59.93.251:80/10178/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Amedia Premium" tvg-logo="https://iptvx.one/picons/amedia-premium.png" group-title="[Не работает]",Amedia Premium
+http://85.234.100.185:80/10162/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="viju TV1000 Romantica HD" tvg-logo="https://iptvx.one/picons/viju-tv1000-romantica.png" group-title="[Не работает]",viju TV1000 Romantica HD
 http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
-#EXTINF:-1 tvg-name="Start Air" tvg-logo="https://iptvx.one/picons/start-air.png" group-title="Кино+",Start Air
+#EXTINF:-1 tvg-name="Start Air" tvg-logo="https://iptvx.one/picons/start-air.png" group-title="[Не работает]",Start Air
 http://51.77.58.55:80/10274/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Start World" tvg-logo="https://iptvx.one/picons/start-world.png" group-title="Кино+",Start World
+#EXTINF:-1 tvg-name="Start World" tvg-logo="https://iptvx.one/picons/start-world.png" group-title="[Не работает]",Start World
 http://51.77.58.55:80/10275/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="31 Канал (Казахстан)" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",31 Канал (Казахстан)
 https://fs.uplink.kz/31kanal/mono.m3u8?token=onlinetv2
@@ -481,53 +483,35 @@ https://fs.uplink.kz/31kanal/mono.m3u8?token=onlinetv2
 http://176.126.166.43:1935/live/312kino/playlist.m3u8
 #EXTINF:-1 tvg-name="В мире животных" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",В мире животных
 https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="ДОЖДЬ" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-26/a9/16/a91698e6d45b7f4fbc834685d8d663d2.jpg" group-title="Кино",ДОЖДЬ
-https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
-#EXTINF:-1 tvg-name="Наш Кинопоказ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино+",Наш Кинопоказ
+#EXTINF:-1 tvg-name="Наш Кинопоказ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Наш Кинопоказ
 http://146.59.93.251:80/10199/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Приключения HD" tvg-logo="https://1rus.ru/content/y1/o4/OKSM8mP4jI02kaCiMTgQ_720x406.webp" group-title="[Не работает]",Приключения HD
 https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Телеканал Андийцы" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Кино",Телеканал Андийцы
+#EXTINF:-1 tvg-name="Телеканал Андийцы" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="[Не работает]",Телеканал Андийцы
 https://v2.catcast.tv/content/34114/index.m3u8
-#EXTINF:-1 tvg-name="Мелодія FM - Romantic HD" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Музыка",Мелодія FM - Romantic HD
-https://online.melodiafm.ua/MelodiaFM_Romantic_HD
-#EXTINF:-1 tvg-name="Тіса iptv*org*ua" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Музыка",Тіса iptv*org*ua
-http://radio.nrcu.gov.ua:8000/tysafm-mp3
-#EXTINF:-1 tvg-name="Channel 11 (Израиль)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/960px-Kan11Logo.svg.png" group-title="[Не работает]",Channel 11 (Израиль)
-https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="Телеканал Репортер Одеса" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",Телеканал Репортер Одеса
+#EXTINF:-1 tvg-name="Телеканал Репортер Одеса" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",Телеканал Репортер Одеса
 http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8
-#EXTINF:-1 tvg-name="CINEMAN" tvg-logo="https://iptvx.one/picons/cineman.png" group-title="Кино",CINEMAN
+#EXTINF:-1 tvg-name="CINEMAN" tvg-logo="https://iptvx.one/picons/cineman.png" group-title="[Не работает]",CINEMAN
 http://57.128.183.163:80/20972/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="CineMan Thriller" tvg-logo="https://iptvx.one/picons/cineman-thriller.png" group-title="Кино",CineMan Thriller
+#EXTINF:-1 tvg-name="CineMan Thriller" tvg-logo="https://iptvx.one/picons/cineman-thriller.png" group-title="[Не работает]",CineMan Thriller
 http://57.128.183.163:80/20981/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Cineman Катастрофы" tvg-logo="https://iptvx.one/picons/cineman-katastrofy.png" group-title="Кино",Cineman Катастрофы
-https://live.uspeh.my/8957/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 tvg-name="FRESH CINEMA" tvg-logo="https://iptvx.one/picons/fresh-cinema.png" group-title="[Не работает]",FRESH CINEMA
 http://stream.mcquack.net/423/index.m3u8
-#EXTINF:-1 tvg-name="KinoKazka" tvg-logo="https://iptvx.one/picons/kinokazka.png" group-title="Кино",KinoKazka
-http://51.38.80.122:80/10674/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="KinoLiving HD" tvg-logo="https://iptvx.one/picons/kinoliving.png" group-title="Кино",KinoLiving HD
-http://54.37.138.30:80/10112/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Kinowood HD" tvg-logo="https://iptvx.one/picons/kinowood.png" group-title="Кино",Kinowood HD
-http://146.59.93.251:80/10225/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="КИНОСАТ" tvg-logo="https://iptvx.one/picons/kinosat.png" group-title="Кино+",КИНОСАТ
+#EXTINF:-1 tvg-name="КИНОСАТ" tvg-logo="https://iptvx.one/picons/kinosat.png" group-title="[Не работает]",КИНОСАТ
 http://146.59.93.251:80/10200/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Душевное" tvg-logo="https://iptvx.one/picons/dushevnoe.png" group-title="[Не работает]",Душевное
 http://stream.mcquack.net/213/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="shokiruyushchee-hd" tvg-name="Шокирующее HD" tvg-logo="https://iptvx.one/picons/shokiruyushchee-hd.png" group-title="Кино+",Шокирующее HD
+#EXTINF:-1 tvg-id="shokiruyushchee-hd" tvg-name="Шокирующее HD" tvg-logo="https://iptvx.one/picons/shokiruyushchee-hd.png" group-title="[Не работает]",Шокирующее HD
 http://146.59.93.251:80/10194/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Блокбастер HD" tvg-logo="https://iptvx.one/picons/blokbaster.png" group-title="Кино+",Блокбастер HD
+#EXTINF:-1 tvg-name="Блокбастер HD" tvg-logo="https://iptvx.one/picons/blokbaster.png" group-title="[Не работает]",Блокбастер HD
 http://146.59.93.251:80/10197/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-id="ostrosyuzhetnoe_hd" tvg-name="Остросюжетное HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Ostrosyuzhetnoe.png" group-title="Кино+",Остросюжетное HD
+#EXTINF:-1 tvg-id="ostrosyuzhetnoe_hd" tvg-name="Остросюжетное HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Ostrosyuzhetnoe.png" group-title="[Не работает]",Остросюжетное HD
 http://54.37.138.30:80/10125/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Fresh Romantic HD" tvg-logo="https://iptvx.one/picons/fresh-romantic.png" group-title="[Не работает]",Fresh Romantic HD
 http://stream.mcquack.net/433/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="Kinosweet HD" tvg-logo="https://iptvx.one/picons/kinosweet.png" group-title="[Не работает]",Kinosweet HD
-http://stream.mcquack.net/447/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="Сiмейнi Мелодрами+" tvg-logo="https://iptvx.one/picons/cineman-melodrama.png" group-title="Кино",Сiмейнi Мелодрами+
+#EXTINF:-1 tvg-name="Сiмейнi Мелодрами+" tvg-logo="https://iptvx.one/picons/cineman-melodrama.png" group-title="[Не работает]",Сiмейнi Мелодрами+
 http://135.125.235.54:80/10664/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Хит HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Hit.png" group-title="Кино+",Хит HD
+#EXTINF:-1 tvg-name="Хит HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Hit.png" group-title="[Не работает]",Хит HD
 http://146.59.93.251:80/10198/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Investigation Discovery" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Discovery.png" group-title="[Не работает]",Investigation Discovery
 http://stream.mcquack.net/205/index.m3u8
@@ -535,27 +519,17 @@ http://stream.mcquack.net/205/index.m3u8
 http://stream.mcquack.net/39/index.m3u8
 #EXTINF:-1 tvg-name="Maincast Кiберспорт" tvg-logo="https://ushba.tv/assets/images/logo-roku1.png" group-title="[Не работает]",Maincast Кiберспорт
 http://stream.mcquack.net/490/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="канал" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",канал
-http://57.128.196.118:80/10609/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Моя стихия" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Моя стихия
 http://stream.mcquack.net/141/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="Премиальное" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино+",Премиальное
+#EXTINF:-1 tvg-name="Премиальное" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Премиальное
 http://54.37.138.30:80/10124/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Премиальное HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино+",Премиальное HD
+#EXTINF:-1 tvg-name="Премиальное HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Премиальное HD
 http://54.37.138.30:80/10124/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Соль" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Соль
 http://stream.mcquack.net/398/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="ТБ HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Futbol%201.png" group-title="Украина",ТБ HD
+#EXTINF:-1 tvg-name="СТБ HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Futbol%201.png" group-title="[Не работает]",СТБ HD
 http://57.128.196.118:80/10612/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="2+2" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",2+2
-http://94.103.0.157:8080/10616/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Машина часу" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",Машина часу
 http://stream.mcquack.net/140/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="МТМ Запоріжжя" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",МТМ Запоріжжя
+#EXTINF:-1 tvg-name="МТМ Запоріжжя" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",МТМ Запоріжжя
 http://135.125.235.54:80/10646/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="ОЦЕ" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",ОЦЕ
-http://57.128.196.118:80/10644/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Перший Автомобільний" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",Перший Автомобільний
-http://135.125.235.54:80/10630/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Страшное HD" tvg-logo="https://iptvx.one/picons/strashnoe.png" group-title="Кино+",Страшное HD
-http://146.59.93.251:80/10188/index.m3u8?token=0C0BB8C458E3

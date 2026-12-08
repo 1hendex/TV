@@ -380,12 +380,20 @@ def collect_candidates(
     targets: dict[str, dict] = {}
     candidates: dict[tuple[str, str], dict] = {}
 
+    banned = (
+        "127.0.0.1:", "udp://", "porn", "cinerama.uz", "ngenix.net",
+        "0c0bb8c458e3", "00x00.es", "live.uspeh.my", "185.76.10.53",
+        "only4.tv", "tvdosug.net", "skygo.mn", "tom-dzherri.net",
+    )
+
     for e in clean_entries:
         in_broken = e["group"] == "[Не работает]"
         in_kp = e["group"] == "Кино+"
         if "all" in scopes or ("broken" in scopes and in_broken) or ("kinoplus" in scopes and in_kp):
             k = norm_name(e["title"])
             targets[k] = {"key": k, "name": e["title"], "loose_key": norm_name(e["title"], loose=True)}
+            if any(b in e["url"].lower() for b in banned):
+                continue
             candidates[(k, e["url"])] = {
                 "channel_key": k,
                 "channel_name": e["title"],
@@ -405,7 +413,8 @@ def collect_candidates(
         for e in parse_m3u(f):
             u = e["url"]
             path_low = urlparse(u).path.lower()
-            if any(b in u.lower() for b in ("127.0.0.1:", "udp://", "/udp/", "porn", "cinerama.uz", "ngenix.net")) or path_low.endswith(".mp4"):
+            low_u = u.lower()
+            if any(b in low_u for b in banned) or path_low.endswith(".mp4"):
                 continue
             k_exact = norm_name(e["title"])
             k_loose = norm_name(e["title"], loose=True)
