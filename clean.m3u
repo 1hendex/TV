@@ -453,22 +453,22 @@ http://194.213.121.1:4321/udp/228.0.3.218:1234
 http://194.213.121.1:4321/udp/228.0.0.217:1234
 #EXTINF:-1 tvg-name="Страшное HD" tvg-logo="https://iptvx.one/picons/strashnoe.png" group-title="Кино+",Страшное HD
 http://vod.tuva.ru/nst/index.m3u8
-#EXTINF:-1 tvg-name="ДОЖДЬ" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-26/a9/16/a91698e6d45b7f4fbc834685d8d663d2.jpg" group-title="[Не работает]",ДОЖДЬ
+#EXTINF:-1 tvg-name="ДОЖДЬ" tvg-logo="https://pic.rtbcdn.ru/video/2025-05-26/a9/16/a91698e6d45b7f4fbc834685d8d663d2.jpg" group-title="Кино",ДОЖДЬ
 https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Cineman Катастрофы" tvg-logo="https://iptvx.one/picons/cineman-katastrofy.png" group-title="[Не работает]",Cineman Катастрофы
 https://live.uspeh.my/8957/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
-#EXTINF:-1 tvg-name="Охотник и рыболов HD" tvg-logo="https://i.imgur.com/kK3h4aR.png" group-title="[Не работает]",Охотник и рыболов HD
+#EXTINF:-1 tvg-name="Охотник и рыболов HD" tvg-logo="https://i.imgur.com/kK3h4aR.png" group-title="Кино",Охотник и рыболов HD
 http://91.205.196.7:8000/play/a028
-#EXTINF:-1 tvg-name="Сити Эдем - КиноНовелла" tvg-logo="https://i.imgur.com/kK3h4aR.png" group-title="[Не работает]",Сити Эдем - КиноНовелла
+#EXTINF:-1 tvg-name="Сити Эдем - КиноНовелла" tvg-logo="https://i.imgur.com/kK3h4aR.png" group-title="Кино",Сити Эдем - КиноНовелла
 https://cityeden.catcast.tv/content/46209/index.m3u8
-#EXTINF:-1 tvg-name="Че!" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Che.png" group-title="[Не работает]",Че!
-http://s7.merlive.am/Che/index.m3u8
+#EXTINF:-1 tvg-name="Че!" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Che.png" group-title="Кино",Че!
+https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
 #EXTINF:-1 tvg-name=".Sci-Fi" tvg-logo="https://i.imgur.com/nSSUHcg.png" group-title="[Не работает]",.Sci-Fi
 http://147.45.50.26:80/10147/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Discovery Channel HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Discovery.png" group-title="[Не работает]",Discovery Channel HD
-http://91.205.196.7:8000/play/a023
-#EXTINF:-1 tvg-id="amedia_hit_hd" tvg-name="Amedia Hit HD" tvg-logo="https://iptvx.one/picons/amedia-hit.png" group-title="[Не работает]",Amedia Hit HD
-http://146.59.93.251:80/10178/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Discovery Channel HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Discovery.png" group-title="Кино",Discovery Channel HD
+https://uk.ukrainske.tv/discovery-channel-hd/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoid2ViIiwidWlkIjoxMDIwNTU1LCJzdWJzY3JpcHRpb24iOlsiRlJFRSIsIk1BWCIsIlZPRCJdLCJpYXQiOjE3OTY4MDE1OTYsImV4cCI6MTc5Njg4Nzk5NiwiZGV2aWNlIjp7ImlkIjoiZTYyNzQ5NTctZjgwMi00NmIyLWE2YjUtN2QxNmM4NmViMDcxIn0sInRva2VuX3V1aWQiOiI2YjE5MDQzYzdiYjYzIn0.alc4JoQGaY3fp8oLfphEEu4zO3MHMLmvroqresz3XCY
+#EXTINF:-1 tvg-id="amedia_hit_hd" tvg-name="Amedia Hit HD" tvg-logo="https://iptvx.one/picons/amedia-hit.png" group-title="Кино+",Amedia Hit HD
+https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 #EXTINF:-1 tvg-name="Amedia Premium" tvg-logo="https://iptvx.one/picons/amedia-premium.png" group-title="[Не работает]",Amedia Premium
 http://85.234.100.185:80/10162/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="viju TV1000 Romantica HD" tvg-logo="https://iptvx.one/picons/viju-tv1000-romantica.png" group-title="[Не работает]",viju TV1000 Romantica HD
@@ -487,9 +487,9 @@ https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
 http://146.59.93.251:80/10199/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="Приключения HD" tvg-logo="https://1rus.ru/content/y1/o4/OKSM8mP4jI02kaCiMTgQ_720x406.webp" group-title="[Не работает]",Приключения HD
 https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Телеканал Андийцы" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="[Не работает]",Телеканал Андийцы
+#EXTINF:-1 tvg-name="Телеканал Андийцы" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Кино",Телеканал Андийцы
 https://v2.catcast.tv/content/34114/index.m3u8
-#EXTINF:-1 tvg-name="Телеканал Репортер Одеса" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",Телеканал Репортер Одеса
+#EXTINF:-1 tvg-name="Телеканал Репортер Одеса" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",Телеканал Репортер Одеса
 http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8
 #EXTINF:-1 tvg-name="CINEMAN" tvg-logo="https://iptvx.one/picons/cineman.png" group-title="[Не работает]",CINEMAN
 http://57.128.183.163:80/20972/index.m3u8?token=0C0BB8C458E3
@@ -497,8 +497,8 @@ http://57.128.183.163:80/20972/index.m3u8?token=0C0BB8C458E3
 http://57.128.183.163:80/20981/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="FRESH CINEMA" tvg-logo="https://iptvx.one/picons/fresh-cinema.png" group-title="[Не работает]",FRESH CINEMA
 http://stream.mcquack.net/423/index.m3u8
-#EXTINF:-1 tvg-name="КИНОСАТ" tvg-logo="https://iptvx.one/picons/kinosat.png" group-title="[Не работает]",КИНОСАТ
-http://146.59.93.251:80/10200/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="КИНОСАТ" tvg-logo="https://iptvx.one/picons/kinosat.png" group-title="Кино+",КИНОСАТ
+https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
 #EXTINF:-1 tvg-name="Душевное" tvg-logo="https://iptvx.one/picons/dushevnoe.png" group-title="[Не работает]",Душевное
 http://stream.mcquack.net/213/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="shokiruyushchee-hd" tvg-name="Шокирующее HD" tvg-logo="https://iptvx.one/picons/shokiruyushchee-hd.png" group-title="[Не работает]",Шокирующее HD
