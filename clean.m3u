@@ -511,8 +511,8 @@ http://54.37.138.30:80/10125/index.m3u8?token=0C0BB8C458E3
 http://stream.mcquack.net/433/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Сiмейнi Мелодрами+" tvg-logo="https://iptvx.one/picons/cineman-melodrama.png" group-title="[Не работает]",Сiмейнi Мелодрами+
 http://135.125.235.54:80/10664/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Хит HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Hit.png" group-title="[Не работает]",Хит HD
-http://146.59.93.251:80/10198/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Хит HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Hit.png" group-title="Кино+",Хит HD
+http://176.113.48.221:8986/54
 #EXTINF:-1 tvg-name="Investigation Discovery" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Discovery.png" group-title="[Не работает]",Investigation Discovery
 http://stream.mcquack.net/205/index.m3u8
 #EXTINF:-1 tvg-name="Kentron (Армения)" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Kentron (Армения)
