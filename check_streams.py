@@ -20,7 +20,7 @@ import urllib.request
 from dataclasses import asdict, dataclass
 from urllib.parse import urlparse
 
-RADIO_KEYWORDS = ("радіо", "радио", "radio", "fm", "тіса", "мелодія")
+RADIO_KEYWORDS = ("радіо", "радио", "radio", "fm", "тіса", "мелодія", "львівська хвиля")
 
 REMOTE_SOURCES = (
     ("avto-full.m3u", "https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto-full.m3u"),
@@ -166,7 +166,7 @@ class CheckResult:
 
 
 def probe_candidate(
-    ffprobe_bin: str, item: dict, limiter: HostRateLimiter | None = None
+    ffprobe_bin: str, item: dict, limiter: HostRateLimiter | None = None, *, check_language: bool = True
 ) -> tuple[bool, str, bool, bool, str, list[str]]:
     """Verify stream reachability, video/audio presence, and audio language tags via ffprobe."""
     url = item["url"]
@@ -207,7 +207,7 @@ def probe_candidate(
         return False, "no audio stream", has_video, False, res, langs
     if not is_radio and not has_video:
         return False, "no video stream", False, has_audio, res, langs
-    if not is_radio and all(l in ("eng", "en", "pol", "pl", "ron", "ro", "deu", "de") for l in langs):
+    if check_language and not is_radio and all(l in ("eng", "en", "pol", "pl", "ron", "ro", "deu", "de") for l in langs):
         return False, f"non-russian audio {langs}", has_video, has_audio, res, langs
     return True, "ok", has_video, has_audio, res, langs
 
@@ -373,6 +373,8 @@ def collect_candidates(
     clean_path: pathlib.Path,
     playlist_files: list[pathlib.Path],
     scope: str = "broken,kinoplus",
+    failed_entries: set[tuple[str, str]] | None = None,
+    current_only: bool = False,
 ) -> list[dict]:
     """Collect unique candidate URLs for target channels in clean.m3u."""
     scopes = {s.strip().lower() for s in scope.split(",") if s.strip()}
@@ -391,8 +393,10 @@ def collect_candidates(
         in_kp = e["group"] == "Кино+"
         if "all" in scopes or ("broken" in scopes and in_broken) or ("kinoplus" in scopes and in_kp):
             k = norm_name(e["title"])
+            if failed_entries is not None and (k, e["url"]) not in failed_entries:
+                continue
             targets[k] = {"key": k, "name": e["title"], "loose_key": norm_name(e["title"], loose=True)}
-            if any(b in e["url"].lower() for b in banned):
+            if not current_only and any(b in e["url"].lower() for b in banned):
                 continue
             candidates[(k, e["url"])] = {
                 "channel_key": k,
@@ -400,6 +404,9 @@ def collect_candidates(
                 "url": e["url"],
                 "sources": ["clean.m3u(existing)"],
             }
+
+    if current_only:
+        return list(candidates.values())
 
     loose_to_keys: dict[str, list[str]] = {}
     for k, info in targets.items():
@@ -569,6 +576,16 @@ def run_self_test() -> None:
     assert infer_group("Amedia Hit HD") == "Кино+"
     assert res_pixels("1920x1080") == 2073600
 
+    with tempfile.TemporaryDirectory() as tmp:
+        playlist = pathlib.Path(tmp) / "clean.m3u"
+        playlist.write_text("#EXTM3U\n#EXTINF:-1,Test\nhttps://example.com/a\n", encoding="utf-8")
+        assert collect_candidates(playlist, [], "all", set()) == []
+        assert len(collect_candidates(playlist, [], "all", {(norm_name("Test"), "https://example.com/a")})) == 1
+
+        playlist.write_text("#EXTM3U\n#EXTINF:-1,Test\nhttps://example.com/ngenix.net\n", encoding="utf-8")
+        assert not collect_candidates(playlist, [], "all")
+        assert len(collect_candidates(playlist, [], "all", current_only=True)) == 1
+
     limiter = HostRateLimiter(max_per_host=1, min_delay_s=0.15)
     t0 = time.monotonic()
     with limiter.acquire("http://example.com/1"):
@@ -585,6 +602,8 @@ def main() -> int:
     parser.add_argument("--playlists-dir", action="append", default=[])
     parser.add_argument("--refresh-sources", action="store_true", help="Fetch latest avto-full, tva, and iptv-org playlists")
     parser.add_argument("--scope", default="broken,kinoplus", help="Comma-separated: broken, kinoplus, all")
+    parser.add_argument("--current-only", action="store_true", help="Audit every current URL in scope, without fetching alternatives")
+    parser.add_argument("--failed-from", type=pathlib.Path, help="Check only failed entries from a prior JSON report")
     parser.add_argument("--duration", type=int, default=60)
     parser.add_argument("--probe-workers", type=int, default=16)
     parser.add_argument("--play-workers", type=int, default=12)
@@ -621,17 +640,27 @@ def main() -> int:
             playlist_files.extend(sorted(d.glob("*.m3u")))
 
     with tempfile.TemporaryDirectory() as tmp_dir:
-        if args.refresh_sources:
+        if args.refresh_sources and not args.current_only:
             playlist_files.extend(fetch_remote_sources(pathlib.Path(tmp_dir)))
 
-        candidates = collect_candidates(clean_path, playlist_files, scope=args.scope)
+        failed_entries = None
+        if args.failed_from:
+            prior_results = json.loads(args.failed_from.read_text("utf-8"))
+            failed_entries = {(row["channel_key"], row["url"]) for row in prior_results if not row["ok"]}
+        candidates = collect_candidates(
+            clean_path, playlist_files, scope=args.scope,
+            failed_entries=failed_entries, current_only=args.current_only,
+        )
         print(f"Candidates collected: {len(candidates)} (per_host={args.per_host_concurrency}, delay={args.per_host_delay}s)", flush=True)
 
         t_start = time.monotonic()
         probed_ok: list[tuple[dict, tuple[bool, bool, str, list[str]]]] = []
         results: list[CheckResult] = []
         with concurrent.futures.ThreadPoolExecutor(max_workers=args.probe_workers) as ex:
-            fut_map = {ex.submit(probe_candidate, ffprobe_bin, c, limiter): c for c in candidates}
+            fut_map = {
+                ex.submit(probe_candidate, ffprobe_bin, c, limiter, check_language=not args.current_only): c
+                for c in candidates
+            }
             for idx, fut in enumerate(concurrent.futures.as_completed(fut_map), 1):
                 c = fut_map[fut]
                 ok, reason, has_v, has_a, res, langs = fut.result()

@@ -26,7 +26,7 @@ http://tv.ttk.mx:9185
 #EXTINF:-1 tvg-name="viju Nature" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Viasat%20Nature.png" group-title="Кино+",viju Nature
 http://tv.ttk.mx:9186
 #EXTINF:-1 tvg-name="viju+ Sport" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Viasat%20Sport.png" group-title="Кино+",viju+ Sport
-http://tv.ttk.mx:9187
+http://178.134.1.158:8081/viasatsport/index.m3u8
 #EXTINF:-1 tvg-name="Дом Кино Премиум" tvg-logo="https://iptvx.one/picons/dom-kino-premium.png" group-title="Кино+",Дом Кино Премиум
 http://tv.ttk.mx:9084
 #EXTINF:-1 tvg-name="Дом Кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Dom%20Kino.png" group-title="Кино+",Дом Кино
@@ -54,7 +54,7 @@ https://kino-1.catcast.tv/content/38617/index.m3u8?token=0ee1b810cb70fabf816a92c
 #EXTINF:-1 tvg-id="kinopokaz" tvg-name="Кинопоказ HD" tvg-logo="https://iptvx.one/picons/kinopokaz.png" group-title="Кино+",Кинопоказ HD
 http://tv.ttk.mx:9150
 #EXTINF:-1 tvg-name="Кино ТВ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kino%20TV.png" group-title="Кино+",Кино ТВ
-http://185.46.16.239:8000/Kino_TV
+http://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Кино ТВ" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kino%20TV.png" group-title="Кино+",Кино ТВ (Резерв)
 http://tv.ttk.mx:9113
 #EXTINF:-1 tvg-name="Киномикс" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Kinomiks.png" group-title="Кино+",Киномикс
@@ -152,7 +152,7 @@ https://iptv.prosto.tv/ch318/video.m3u8
 #EXTINF:-1 tvg-name="Катастрофы" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00295.jpg" group-title="Кино",Катастрофы
 https://iptv.prosto.tv/ch312/video.m3u8
 #EXTINF:-1 tvg-name="КТК (Казахстан)" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино",КТК (Казахстан)
-https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
+http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 #EXTINF:-1 tvg-name="Кулинар ТВ" tvg-logo="https://i.imgur.com/uCgZ4Vf.png" group-title="Кино",Кулинар ТВ
 http://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 #EXTINF:-1 tvg-name="КУХНЯ ТВ" tvg-logo="https://i.imgur.com/uCgZ4Vf.png" group-title="Кино",КУХНЯ ТВ
@@ -164,7 +164,7 @@ http://85.117.61.84/khl/index.m3u8
 #EXTINF:-1 tvg-name="Лес" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00503.jpg" group-title="Кино",Лес
 https://iptv.prosto.tv/ch330/video.m3u8
 #EXTINF:-1 tvg-name="Львівська Хвиля?" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино",Львівська Хвиля?
-http://onair.lviv.fm:8000/lviv.fm
+https://onair.lviv.fm/lviv.fm.hd
 #EXTINF:-1 tvg-name="Матч TV" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20TV.png" group-title="Кино",Матч TV
 http://45.132.87.69:8080/match/index.m3u8
 #EXTINF:-1 tvg-name="Матч Арена" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Arena.png" group-title="Кино",Матч Арена
@@ -324,7 +324,7 @@ https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8
 #EXTINF:-1 tvg-name="Ми-Україна HD" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",Ми-Україна HD
 https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8
 #EXTINF:-1 tvg-name="Наука" tvg-logo="https://i.imgur.com/kK3h4aR.png" group-title="Украина",Наука
-http://tv.ttk.mx:9041
+http://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 tvg-name="НТК" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",НТК
 http://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 tvg-name="НТК Коломия" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",НТК Коломия
@@ -352,7 +352,7 @@ http://svarozhichi.cdn-04.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3
 #EXTINF:-1 tvg-name="СК1 (Житомир)" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="Украина",СК1 (Житомир)
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt720p/playlist.m3u8
 #EXTINF:-1 tvg-name="Сфера ТВ" tvg-logo="https://upload.wikimedia.org/wikipedia/ru/8/88/Sphere-cinema-en.jpg" group-title="Украина",Сфера ТВ
-http://cdn10.live-tv.od.ua:8081/sferarv/sferarv-abr/playlist.m3u8
+https://cdn10.live-tv.cloud/sferarv/sferarv-abr/sferarv/720p/chunks.m3u8
 #EXTINF:-1 tvg-name="ТВА tva*in-ua" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-11/ca/4c/ca4cbcd326547e1b4a7a925142db00d2.jpg" group-title="Украина",ТВА tva*in-ua
 http://rtsp.cdn.ua/tva.ua_live/_definst_/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="ТВА tva*org-ua" tvg-logo="https://pic.rtbcdn.ru/video/2026-04-11/ca/4c/ca4cbcd326547e1b4a7a925142db00d2.jpg" group-title="Украина",ТВА tva*org-ua
