@@ -88,7 +88,7 @@ http://185.46.16.239:8000/Nickelodeon
 #EXTINF:-1 tvg-name="Наше Новое кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Nashe%20Novoe%20Kino.png" group-title="Кино+",Наше Новое кино (Резерв)
 http://91.205.196.7:8000/play/a03k
 #EXTINF:-1 tvg-name="Победа" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Pobeda.png" group-title="Кино+",Победа
-http://tv.ttk.mx:9149
+https://streaming.thestream.cyou/live/43.m3u8
 #EXTINF:-1 tvg-name="Родное Кино" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Rodnoe%20Kino.png" group-title="Кино+",Родное Кино
 http://176.113.48.221:8986/33
 #EXTINF:-1 tvg-name="Русский Роман" tvg-logo="https://iptvx.one/picons/russkiy-roman.png" group-title="Кино+",Русский Роман
