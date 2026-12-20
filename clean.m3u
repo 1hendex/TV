@@ -523,8 +523,8 @@ http://stream.mcquack.net/490/tracks-v1a1/mono.ts.m3u8
 http://stream.mcquack.net/141/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Премиальное" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Премиальное
 http://54.37.138.30:80/10124/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Премиальное HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Премиальное HD
-http://54.37.138.30:80/10124/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Премиальное HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="Кино+",Премиальное HD
+https://fr-01.smotret-televizor.sbs/live/_TE3bAx9C49A4J32.m3u8
 #EXTINF:-1 tvg-name="Соль" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Cinema.png" group-title="[Не работает]",Соль
 http://stream.mcquack.net/398/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="СТБ HD" tvg-logo="https://raw.githubusercontent.com/Jasmeet181/mediaportal-ru-logos/master/TV/.Light/Match%20Futbol%201.png" group-title="[Не работает]",СТБ HD
