@@ -469,8 +469,8 @@ http://rru704.velestore.su/bigteisti10/aa_3_592/mono.m3u8?token=bWFnYXM5ODd8fE9U
 https://uk.ukrainske.tv/discovery-channel-hd/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoid2ViIiwidWlkIjoxMDIwNTU1LCJzdWJzY3JpcHRpb24iOlsiRlJFRSIsIk1BWCIsIlZPRCJdLCJpYXQiOjE3OTY4MDE1OTYsImV4cCI6MTc5Njg4Nzk5NiwiZGV2aWNlIjp7ImlkIjoiZTYyNzQ5NTctZjgwMi00NmIyLWE2YjUtN2QxNmM4NmViMDcxIn0sInRva2VuX3V1aWQiOiI2YjE5MDQzYzdiYjYzIn0.alc4JoQGaY3fp8oLfphEEu4zO3MHMLmvroqresz3XCY
 #EXTINF:-1 tvg-id="amedia_hit_hd" tvg-name="Amedia Hit HD" tvg-logo="https://iptvx.one/picons/amedia-hit.png" group-title="Кино+",Amedia Hit HD
 https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
-#EXTINF:-1 tvg-name="Amedia Premium" tvg-logo="https://iptvx.one/picons/amedia-premium.png" group-title="[Не работает]",Amedia Premium
-http://85.234.100.185:80/10162/index.m3u8?token=0C0BB8C458E3
+#EXTINF:-1 tvg-name="Amedia Premium" tvg-logo="https://iptvx.one/picons/amedia-premium.png" group-title="Кино+",Amedia Premium
+http://rru104.velestore.su/bigteisti1/aa_4_596/mono.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
 #EXTINF:-1 tvg-name="viju TV1000 Romantica HD" tvg-logo="https://iptvx.one/picons/viju-tv1000-romantica.png" group-title="Музыка",viju TV1000 Romantica HD
 http://rru704.velestore.su/bigteisti10/aa_3_582/mono.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
 #EXTINF:-1 tvg-name="Start Air" tvg-logo="https://iptvx.one/picons/start-air.png" group-title="Кино+",Start Air
