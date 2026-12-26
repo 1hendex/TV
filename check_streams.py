@@ -108,7 +108,12 @@ def is_cdn_url(url: str) -> bool:
     parsed = urlparse(url)
     host = (parsed.hostname or "").lower()
     path = parsed.path.lower()
-    cdn_markers = ("cdn", "edge", "hls.gd", "catcast", "prosto.tv", "uspeh", "wallantis", "mediavitrina", "antik.sk", "00x00.es")
+    cdn_markers = (
+        "cdn", "edge", "hls.gd", "catcast", "prosto.tv", "uspeh", "wallantis",
+        "mediavitrina", "antik.sk", "00x00.es", "plinkspile-o.cc", "ntv.ru",
+        "tvmtm.online", "teleport.cc", "radioroks.ua", "melodiafm.ua",
+        "nasheradio.ua", "luxnet.ua", "uplink.kz", "bonus-tv.ru",
+    )
     return any(m in host or m in path for m in cdn_markers)
 
 
@@ -386,6 +391,10 @@ def collect_candidates(
         "127.0.0.1:", "udp://", "porn", "cinerama.uz", "ngenix.net",
         "0c0bb8c458e3", "00x00.es", "live.uspeh.my", "185.76.10.53",
         "only4.tv", "tvdosug.net", "skygo.mn", "tom-dzherri.net",
+        "prokazov.ottolok.net", "ottolok.net", "v3fjozxy.akciatv.ru",
+        "amazzin.pw", "ott.server-iptv.live", "mhd128.iptv2022.com",
+        "cdnua05.hls.tv", "141.95.55.143", "velestore.su",
+        "smotret-televizor.sbs", "thestream.cyou", "ottiptvfilmtvgroup.zapto.org",
     )
 
     for e in clean_entries:
@@ -451,7 +460,7 @@ def infer_group(channel_name: str) -> str:
     low = channel_name.lower()
     if any(w in low for w in ("fm", "радіо", "радио", "тіса", "romantic")):
         return "Музыка"
-    if any(w in low for w in ("2+2", "оце", "репортер", "мтм", "перший автомобільний", "машина часу", "тб hd")) or low == "канал":
+    if any(w in low for w in ("2+2", "оце", "репортер", "мтм", "стб", "перший автомобільний", "машина часу", "тб hd")) or low == "канал":
         return "Украина"
     if any(w in low for w in ("amedia", "viju", "start ", "наш кинопоказ", "киносат", "шокирующее", "остросюжетное", "хит hd", "блокбастер", "премиальное")):
         return "Кино+"
@@ -569,6 +578,8 @@ def run_self_test() -> None:
     assert norm_name("Сiмейнi Мелодрами+") == norm_name("Сімейні Мелодрами+")
     assert norm_name("Кино ТВ HD", loose=True) == "кинотв"
     assert is_cdn_url("http://s2.00x00.es/10179/index.m3u8?token=x")
+    assert is_cdn_url("https://as01.plinkspile-o.cc/122/index.m3u8?token=x")
+    assert is_cdn_url("https://stream.tvmtm.online/hls/live.m3u8")
     assert host_family("http://54.37.138.30:80/10104/index.m3u8") == "00x00"
     assert host_family("http://tv.ttk.mx:9182") == "tv.ttk.mx"
     assert infer_group("2+2") == "Украина"
@@ -585,6 +596,8 @@ def run_self_test() -> None:
         playlist.write_text("#EXTM3U\n#EXTINF:-1,Test\nhttps://example.com/ngenix.net\n", encoding="utf-8")
         assert not collect_candidates(playlist, [], "all")
         assert len(collect_candidates(playlist, [], "all", current_only=True)) == 1
+        playlist.write_text("#EXTM3U\n#EXTINF:-1,Card\nhttp://prokazov.ottolok.net/iptv/x/1/index.m3u8\n", encoding="utf-8")
+        assert not collect_candidates(playlist, [], "all")
 
     limiter = HostRateLimiter(max_per_host=1, min_delay_s=0.15)
     t0 = time.monotonic()
