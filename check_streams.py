@@ -110,9 +110,11 @@ def is_cdn_url(url: str) -> bool:
     path = parsed.path.lower()
     cdn_markers = (
         "cdn", "edge", "hls.gd", "catcast", "prosto.tv", "uspeh", "wallantis",
-        "mediavitrina", "antik.sk", "00x00.es", "plinkspile-o.cc", "ntv.ru",
+        "mediavitrina", "antik.sk", "00x00.es", "ntv.ru",
         "tvmtm.online", "teleport.cc", "radioroks.ua", "melodiafm.ua",
         "nasheradio.ua", "luxnet.ua", "uplink.kz", "bonus-tv.ru",
+        "91.205.196.18", "bl.rutube.ru", "nashnet.tv", "ipnet.ua",
+        "beltelecom.by", "medonecdn.net", "vod.tuva.ru",
     )
     return any(m in host or m in path for m in cdn_markers)
 
@@ -395,6 +397,8 @@ def collect_candidates(
         "amazzin.pw", "ott.server-iptv.live", "mhd128.iptv2022.com",
         "cdnua05.hls.tv", "141.95.55.143", "velestore.su",
         "smotret-televizor.sbs", "thestream.cyou", "ottiptvfilmtvgroup.zapto.org",
+        "plinkspile-o.cc", "ottclub.xyz", "rostelekom.xyz", "dmi3y-tv.online",
+        "ott.watch", "siauliairsavlt.org",
     )
 
     for e in clean_entries:
@@ -578,7 +582,7 @@ def run_self_test() -> None:
     assert norm_name("Сiмейнi Мелодрами+") == norm_name("Сімейні Мелодрами+")
     assert norm_name("Кино ТВ HD", loose=True) == "кинотв"
     assert is_cdn_url("http://s2.00x00.es/10179/index.m3u8?token=x")
-    assert is_cdn_url("https://as01.plinkspile-o.cc/122/index.m3u8?token=x")
+    assert is_cdn_url("http://91.205.196.18:8000/play/a02j")
     assert is_cdn_url("https://stream.tvmtm.online/hls/live.m3u8")
     assert host_family("http://54.37.138.30:80/10104/index.m3u8") == "00x00"
     assert host_family("http://tv.ttk.mx:9182") == "tv.ttk.mx"
@@ -597,6 +601,10 @@ def run_self_test() -> None:
         assert not collect_candidates(playlist, [], "all")
         assert len(collect_candidates(playlist, [], "all", current_only=True)) == 1
         playlist.write_text("#EXTM3U\n#EXTINF:-1,Card\nhttp://prokazov.ottolok.net/iptv/x/1/index.m3u8\n", encoding="utf-8")
+        assert not collect_candidates(playlist, [], "all")
+        playlist.write_text("#EXTM3U\n#EXTINF:-1,Dead\nhttps://as01.plinkspile-o.cc/122/index.m3u8?token=x\n", encoding="utf-8")
+        assert not collect_candidates(playlist, [], "all")
+        playlist.write_text("#EXTM3U\n#EXTINF:-1,KeyErr\nhttp://ott.watch/stream/PBU2IRPDLW/349.m3u8\n", encoding="utf-8")
         assert not collect_candidates(playlist, [], "all")
 
     limiter = HostRateLimiter(max_per_host=1, min_delay_s=0.15)
