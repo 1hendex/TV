@@ -509,8 +509,8 @@ http://57.128.183.163:80/20972/index.m3u8?token=0C0BB8C458E3
 http://57.128.183.163:80/20981/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 tvg-name="FRESH CINEMA" tvg-logo="https://iptvx.one/picons/fresh-cinema.png" group-title="[Не работает]",FRESH CINEMA
 http://stream.mcquack.net/423/index.m3u8
-#EXTINF:-1 tvg-name="КИНОСАТ" tvg-logo="https://iptvx.one/picons/kinosat.png" group-title="[Не работает]",КИНОСАТ
-https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
+#EXTINF:-1 tvg-name="КИНОСАТ" tvg-logo="https://iptvx.one/picons/kinosat.png" group-title="Кино+",КИНОСАТ
+http://5.188.221.43:8080/play/kinosat
 #EXTINF:-1 tvg-name="Душевное" tvg-logo="https://iptvx.one/picons/dushevnoe.png" group-title="[Не работает]",Душевное
 http://rru704.velestore.su/bigteisti10/aa_4_587/mono.m3u8?token=bWFnYXM5ODd8fE9UazVOVFUxTVRFeA==
 #EXTINF:-1 tvg-name="Fresh Romantic HD" tvg-logo="https://iptvx.one/picons/fresh-romantic.png" group-title="[Не работает]",Fresh Romantic HD
