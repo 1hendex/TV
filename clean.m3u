@@ -401,7 +401,7 @@ http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8
 http://5.188.221.43:8080/play/kinosat
 #EXTINF:-1 tvg-name="viju+ Premiere HD" tvg-logo="https://iptvx.one/picons/vip-premiere.png" group-title="Кино+",viju+ Premiere HD
 http://185.249.173.133:3333/play/a071/index.m3u8
-#EXTINF:-1 tvg-name="viju+ Megahit HD" tvg-logo="https://iptvx.one/picons/vip-megahit.png" group-title="[Не работает]",viju+ Megahit HD
+#EXTINF:-1 tvg-name="viju+ Megahit HD" tvg-logo="https://iptvx.one/picons/vip-megahit.png" group-title="Кино+",viju+ Megahit HD
 http://185.249.173.133:3333/play/a0ao/index.m3u8
 #EXTINF:-1 tvg-name="viju+ Comedy HD" tvg-logo="https://iptvx.one/picons/vip-comedy.png" group-title="Кино+",viju+ Comedy HD
 http://185.249.173.133:3333/play/a073/index.m3u8
