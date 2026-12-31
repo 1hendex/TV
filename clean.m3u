@@ -487,11 +487,11 @@ https://ottiptvfilmtvgroup.zapto.org:8080/FILMTVKinozal/index.m3u8?token=eyJ0eXA
 https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
 #EXTINF:-1 tvg-id="http://ottiptvfilmtvgroup.zapto.org:8568/epg.xml" tvg-name="Film TV Kids" tvg-logo="https://i.imgur.com/eJXfMh0.png" group-title="[Не работает]",Film TV Kids
 https://ottiptvfilmtvgroup.zapto.org:8080/FilmTVKids/index.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3ODg2ODMzNjIsImV4cCI6MTc4ODc2OTc2Miwic3ViIjoiQWRtaW4ifQ.elQlt9rDrYlfbg85aZPXxIarprRqhdf58qFUNs3wQqs
-#EXTINF:-1 tvg-name="KinoKazka" tvg-logo="https://iptvx.one/picons/kinokazka.png" group-title="[Не работает]",KinoKazka
+#EXTINF:-1 tvg-name="KinoKazka" tvg-logo="https://iptvx.one/picons/kinokazka.png" group-title="Кино",KinoKazka
 http://194.213.121.1:4321/udp/228.0.2.208:1234
-#EXTINF:-1 tvg-name="Kinowood HD" tvg-logo="https://iptvx.one/picons/kinowood.png" group-title="[Не работает]",Kinowood HD
-http://194.213.121.1:4321/udp/228.0.1.21:1234
-#EXTINF:-1 tvg-name="Kinosweet HD" tvg-logo="https://iptvx.one/picons/kinosweet.png" group-title="[Не работает]",Kinosweet HD
+#EXTINF:-1 tvg-name="Kinowood HD" tvg-logo="https://iptvx.one/picons/kinowood.png" group-title="Кино",Kinowood HD
+http://194.213.121.1:4321/udp/228.0.4.21:1234
+#EXTINF:-1 tvg-name="Kinosweet HD" tvg-logo="https://iptvx.one/picons/kinosweet.png" group-title="Кино",Kinosweet HD
 http://194.213.121.1:4321/udp/228.0.1.22:1234
 #EXTINF:-1 tvg-name="Cineman Катастрофы" tvg-logo="https://iptvx.one/picons/cineman-katastrofy.png" group-title="[Не работает]",Cineman Катастрофы
 https://live.uspeh.my/8957/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
